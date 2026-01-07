@@ -165,14 +165,6 @@ local function getPlayerVehicle()
   return 0
 end
 
-
-local function cleanupLiftProp()
-  if State.liftProp and DoesEntityExist(State.liftProp) then
-    DeleteEntity(State.liftProp)
-  end
-  State.liftProp = nil
-end
-
 function removeDoor(veh, doorIndex)
     if not DoesEntityExist(veh) then return end
     if not ensureControl(veh) then return end

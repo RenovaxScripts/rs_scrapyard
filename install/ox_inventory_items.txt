@@ -1,116 +1,116 @@
 -- Renovax Scripts Scrapyard
 
-	-- ===== TOOLS =====
-    ['toolbox'] = {
-        label = 'Toolbox',
-        weight = 3000,
-        stack = false,
-        close = true,
-        description = 'Sada nářadí pro rozebírání vozidel'
-    },
+-- ===== TOOLS =====
+['toolbox'] = {
+    label = 'Toolbox',
+    weight = 3000,
+    stack = false,
+    close = true,
+    description = 'Set of tools for dismantling vehicles'
+},
 
-    ['wrench'] = {
-        label = 'Klíč',
-        weight = 1500,
-        stack = false,
-        close = true,
-        description = 'Utahovací klíč'
-    },
+['wrench'] = {
+    label = 'Wrench',
+    weight = 1500,
+    stack = false,
+    close = true,
+    description = 'Tightening wrench'
+},
 
-    ['advancedkit'] = {
-        label = 'Advanced Kit',
-        weight = 4000,
-        stack = false,
-        close = true,
-        description = 'Pokročilá mechanická sada'
-    },
+['advancedkit'] = {
+    label = 'Advanced Kit',
+    weight = 4000,
+    stack = false,
+    close = true,
+    description = 'Advanced mechanical toolkit'
+},
 
-    -- ===== BASIC SCRAP =====
-    ['scrap_metal'] = {
-        label = 'Kovový šrot',
-        weight = 500,
-        stack = true,
-        close = true,
-        description = 'Kus kovového odpadu'
-    },
+-- ===== BASIC SCRAP =====
+['scrap_metal'] = {
+    label = 'Scrap Metal',
+    weight = 500,
+    stack = true,
+    close = true,
+    description = 'Piece of metal scrap'
+},
 
-    ['plastic'] = {
-        label = 'Plast',
-        weight = 200,
-        stack = true,
-        close = true,
-        description = 'Recyklovatelný plast'
-    },
+['plastic'] = {
+    label = 'Plastic',
+    weight = 200,
+    stack = true,
+    close = true,
+    description = 'Recyclable plastic'
+},
 
-    ['rubber'] = {
-        label = 'Guma',
-        weight = 300,
-        stack = true,
-        close = true,
-        description = 'Použitelná guma z pneumatik'
-    },
+['rubber'] = {
+    label = 'Rubber',
+    weight = 300,
+    stack = true,
+    close = true,
+    description = 'Usable rubber from tires'
+},
 
-    -- ===== ENGINE PARTS =====
-    ['catalyst'] = {
-        label = 'Katalyzátor',
-        weight = 2500,
-        stack = true,
-        close = true,
-        description = 'Katalyzátor z výfukového systému'
-    },
+-- ===== ENGINE PARTS =====
+['catalyst'] = {
+    label = 'Catalytic Converter',
+    weight = 2500,
+    stack = true,
+    close = true,
+    description = 'Catalytic converter from the exhaust system'
+},
 
-    ['sparkplugs'] = {
-        label = 'Zapalovací svíčky',
-        weight = 200,
-        stack = true,
-        close = true,
-        description = 'Sada zapalovacích svíček'
-    },
+['sparkplugs'] = {
+    label = 'Spark Plugs',
+    weight = 200,
+    stack = true,
+    close = true,
+    description = 'Set of spark plugs'
+},
 
-    ['car_battery'] = {
-        label = 'Autobaterie',
-        weight = 6000,
-        stack = false,
-        close = true,
-        description = 'Funkční autobaterie'
-    },
+['car_battery'] = {
+    label = 'Car Battery',
+    weight = 6000,
+    stack = false,
+    close = true,
+    description = 'Functional car battery'
+},
 
-    ['abs_unit'] = {
-        label = 'ABS jednotka',
-        weight = 3500,
-        stack = false,
-        close = true,
-        description = 'Řídící jednotka ABS'
-    },
+['abs_unit'] = {
+    label = 'ABS Unit',
+    weight = 3500,
+    stack = false,
+    close = true,
+    description = 'ABS control unit'
+},
 
-    ['alternator'] = {
-        label = 'Alternátor',
-        weight = 4500,
-        stack = false,
-        close = true,
-        description = 'Alternátor z motoru'
-    },
+['alternator'] = {
+    label = 'Alternator',
+    weight = 4500,
+    stack = false,
+    close = true,
+    description = 'Alternator from the engine'
+},
 
-    ['radiator'] = {
-        label = 'Radiátor',
-        weight = 5000,
-        stack = false,
-        close = true,
-        description = 'Chladič motoru'
-    },
+['radiator'] = {
+    label = 'Radiator',
+    weight = 5000,
+    stack = false,
+    close = true,
+    description = 'Engine cooling radiator'
+},
 
-    ['ecu'] = {
-        label = 'ECU jednotka',
-        weight = 2000,
-        stack = false,
-        close = true,
-        description = 'Řídící jednotka motoru'
-    },
+['ecu'] = {
+    label = 'ECU Unit',
+    weight = 2000,
+    stack = false,
+    close = true,
+    description = 'Engine control unit'
+},
 
-    ['turbo'] = {
-        label = 'Turbo',
-        weight = 5500,
-        stack = false,
-        close = true,
-        description = 'Turbodmychadlo'
-    },
+['turbo'] = {
+    label = 'Turbo',
+    weight = 5500,
+    stack = false,
+    close = true,
+    description = 'Turbocharger'
+},

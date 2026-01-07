@@ -17,7 +17,7 @@ Config.SoundSet  = 'HUD_FRONTEND_DEFAULT_SOUNDSET'
 Config.ReservationCooldownSeconds = 180 
 Config.SlotTimeoutSeconds = 120            
 Config.DeleteVehicleDelaySeconds = 10      
-Config.OnlyOwnerVehicles = false          -- povolit rozebírání jen vlastníkům vozidel
+Config.OnlyOwnerVehicles = false          -- allow dismantling only for vehicle owners
 
 Config.Marker = {
   enabled = true,
@@ -27,37 +27,27 @@ Config.Marker = {
 }
 
 Config.SlotInteractRadius = 2.5
-Config.VehicleLift = {
-  enabled = true,
-  mode = 'prop', -- 'simple' (zvednutí Z) | 'prop' (prop jack pod auto)
-  
-  liftZ = 1.75,
-  liftSeconds = 2.0,
-  propModel = 'prop_carjack',
-  propOffset = vec3(0.0, 0.0, -0.15),
-  propHeadingOffset = 90.0,
-}
 
--- ============ Restrictions / anti exploit ============
+-- ============ Restrictions / anti-exploit ============
 Config.Restrictions = {
-  -- vozidla, co nelze rozebrat (modely)
+  -- vehicles that cannot be dismantled (models)
   ModelBlacklist = {
     -- 'police', 'police2', 'ambulance'
   },
 
-  ModelWhitelist = { -- pokud vyplníš, povolí se jen tyhle
+  ModelWhitelist = { -- if filled, only these are allowed
     -- 'adder'
   },
 
-  -- třídy vozidel (0..21) blacklist (např. 18 = emergency)
+  -- vehicle class blacklist (0..21) e.g., 18 = emergency
   ClassBlacklist = { 18 },
 
-  -- job blacklist (když nechceš, aby policajti/ems používali scrapyard)
+  -- job blacklist (if you don't want cops/EMS to use scrapyard)
   JobBlacklist = {
     'police',
     'ambulance',
     'sheriff',
-    'goverment',
+    'government',
     'FBI',
     'sahp',
   },
@@ -66,7 +56,7 @@ Config.Restrictions = {
   NoOccupants = true,          
 }
 
--- ============ Tools (itemy) ============
+-- ============ Tools (items) ============
 Config.Tools = {
   toolbox = { label = 'Toolbox', item = 'toolbox' },
   wrench = { label = 'Wrench', item = 'wrench' },
@@ -86,7 +76,7 @@ Config.Timings = {
 }
 
 -- ============ Rewards ============
--- Každá část má list možných dropů: { item, min, max, chance (0..1) }
+-- Each part has a list of possible drops: { item, min, max, chance (0..1) }
 Config.Rewards = {
   Hood = {
     { item = 'scrap_metal', min = 2, max = 5, chance = 1.00 },
@@ -141,9 +131,9 @@ Config.Rewards = {
 
 -- Turbo
 Config.Turbo = {
-  -- povolit turbo jen u tříd (např. 6 sport, 7 super) nebo šance.
+  -- allow turbo only for certain classes (e.g., 6 sports, 7 super) or chance.
   AllowedClasses = { 6, 7, 5 },
-  ExtraChanceMultiplier = 1.0, -- můžeš snížit/zvýšit
+  ExtraChanceMultiplier = 1.0, -- can be decreased/increased
 }
 
 -- ============ Estimate (NPC option) ============
@@ -190,7 +180,7 @@ Config.Yards = {
       sprite = 318,
       color = 47,
       scale = 0.85,
-      name = 'Šroťák'
+      name = 'Scrapyard'
     },
 
     slots = {
@@ -226,13 +216,13 @@ Config.SellShop = {
 
 
 Config.EngineItems = {
-  { key='Catalytic',  label='Katalyzátor', tool='wrench',  timeKey='EngineItem' },
-  { key='SparkPlugs', label='Svíčky',      tool='toolbox', timeKey='EngineItem' },
-  { key='Battery',    label='Baterka',     tool='toolbox', timeKey='EngineItem' },
-  { key='ABS',        label='ABS jednotka',tool='wrench',  timeKey='EngineItem' },
+  { key='Catalytic',  label='Catalytic Converter', tool='wrench',  timeKey='EngineItem' },
+  { key='SparkPlugs', label='Spark Plugs',      tool='toolbox', timeKey='EngineItem' },
+  { key='Battery',    label='Battery',          tool='toolbox', timeKey='EngineItem' },
+  { key='ABS',        label='ABS Unit',         tool='wrench',  timeKey='EngineItem' },
 
-  { key='Alternator', label='Alternátor',  tool='wrench',  timeKey='EngineItem' },
-  { key='Radiator',   label='Radiátor',    tool='toolbox', timeKey='EngineItem' },
-  { key='ECU',        label='ECU jednotka',tool='advancedkit', timeKey='EngineItem' },
-  { key='Turbo',      label='Turbo',       tool='advancedkit', timeKey='EngineItem', turbo=true },
+  { key='Alternator', label='Alternator',      tool='wrench',  timeKey='EngineItem' },
+  { key='Radiator',   label='Radiator',        tool='toolbox', timeKey='EngineItem' },
+  { key='ECU',        label='ECU Unit',        tool='advancedkit', timeKey='EngineItem' },
+  { key='Turbo',      label='Turbo',           tool='advancedkit', timeKey='EngineItem', turbo=true },
 }
